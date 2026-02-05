@@ -1,0 +1,8 @@
+enum: ["a", "b", "c"]
+enumNames:
+  - name: "a"
+    description: "1"
+  - name: "b"
+    description: "2"
+  - name: "c"
+    description: "3"    
